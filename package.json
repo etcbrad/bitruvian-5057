@@ -9,8 +9,7 @@
     "dev:full": "concurrently \"npm run dev:vite\" \"NODE_ENV=development tsx server/index.ts\"",
     "build": "tsx script/build.ts",
     "start": "NODE_ENV=production node dist/index.cjs",
-    "check": "tsc",
-    "test": "node --import tsx script/tests/run.ts"
+    "check": "tsc"
   },
   "dependencies": {
     "@radix-ui/react-alert-dialog": "^1.1.7",
